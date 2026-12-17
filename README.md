@@ -1,4 +1,1 @@
-- 👋 Hi, I’m @Gabassi - Senior Account Manager at Recorded Future
-- 👀 Mostly using Github to deploy hobby projects using Vercel, Firebase, Supabase and React/Postgres. Also enjoy things like fiscal policy, personal finance, golf, building basic Python applications, spearfishing, exploring remote locations of this world, gym.. 
-- 💞️ I’m looking to collaborate on projects on growth of anything SaaS
-- 📫 How to reach me - www.gianfrancogabassi.com and gabassig@gmail.com
+
